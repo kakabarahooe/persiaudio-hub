@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "smartbookreader",
+    "slug": "snack-810a1adb-ebcf-4fc1-a8cc-7d14aae2520f",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "Advanced book reader with text and audio (TTS) support. Multiple languages including Persian, English and Arabic. Contains stories, literature and programming books. Built with Expo React Native."
+  }
+}
